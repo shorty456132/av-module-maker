@@ -1,4 +1,5 @@
 # Module Maker
+**This repo has been archived to develop further on a private repo. Everything in this repo should still work as designed**
 
 A Claude Code plugin for scaffolding, compiling, and revising control-system modules —
 Q-SYS plugins and Crestron SIMPL+ and SIMPL# modules today, with Crestron SIMPL# Pro
